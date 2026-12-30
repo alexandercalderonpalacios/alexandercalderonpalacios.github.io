@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Alexander Calderón Palacios</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pinturas, esculturas y libros de Alexander Calderón Palacios, artista de Puerto Rico, Caquetá.">
+<link rel="icon" href="img/principal.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bevan&family=Hanken+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--azul:#2b2e91;--rojo:#c9281f;--tinta:#17183a;--claro:#fff;--sol:#ffd92e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:57px}
+body{margin:0;background:var(--claro);color:var(--tinta);font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2{font-family:Bevan,Rockwell,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,68px)}
+h2{font-size:clamp(30px,3.6vw,46px)}
+h3{font-size:20px;line-height:1.25;margin:0}
+p{margin:0;max-width:62ch;text-wrap:pretty}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--sol);outline-offset:3px;box-shadow:0 0 0 3px var(--tinta)}
+.band{padding:clamp(48px,7vw,104px) max(5vw,18px)}
+.in{max-width:1240px;margin:auto}
+nav{position:sticky;top:0;z-index:2;background:var(--azul);color:#fff;display:flex;gap:4px 26px;padding:0 max(5vw,18px);align-items:center}
+nav a{text-decoration:none;padding:16px 0;min-height:44px;font-weight:600}
+nav a:hover{text-decoration:underline}
+nav a:first-child{margin-right:auto}
+.hero{background:var(--azul);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,46%);min-height:min(82vh,800px)}
+.hero>div{padding:48px 5vw;padding-left:max(5vw,18px,calc((100vw - 1240px)/2));align-self:center;display:grid;gap:22px}
+.hero p{font-size:20px;max-width:34ch}
+.hero img{width:100%;height:100%;max-height:800px;object-fit:cover;object-position:50% 25%}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:var(--sol);color:var(--tinta);font:600 17px "Hanken Grotesk",system-ui,sans-serif;text-decoration:none;border:0;border-radius:4px;cursor:pointer;justify-self:start}
+.btn:hover{background:#fff}
+.gal{display:flex;flex-wrap:wrap;gap:34px 22px;margin-top:40px}
+.gal::after{content:"";flex:1000 0 0}
+.gal button{flex:var(--r) 1 calc(var(--r)*290px);max-width:calc(var(--r)*420px);padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:zoom-in}
+.gal img{width:100%;aspect-ratio:var(--r);object-fit:cover;background:#e6e6f2}
+.gal strong{display:block;margin-top:12px;font-size:18px;line-height:1.3}
+.gal button:hover strong{text-decoration:underline}
+.gal span{display:block;font-size:15px}
+.nota{margin-top:14px}
+.sub{margin-top:clamp(56px,7vw,96px)}
+#esculturas{align-items:flex-end;gap:48px clamp(28px,5vw,72px)}
+#esculturas button{flex:0 1 auto;max-width:100%}
+#esculturas img{height:300px;width:auto;max-width:100%;object-fit:contain;object-position:left bottom;background:none}
+#esculturas button span,#esculturas button strong{max-width:220px}
+.vida{background:var(--rojo);color:#fff}
+.vida blockquote{margin:28px 0 0;font-size:clamp(20px,2vw,25px);line-height:1.45;font-weight:600}
+.dos{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,88px);align-items:start}
+.vida p+p{margin-top:16px}
+.vida h2{margin-bottom:24px}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:5.2em minmax(0,1fr);padding:15px 0;border-top:1px solid #ffffff70}
+li b{font:400 22px/1.25 Bevan,Rockwell,serif}
+#trayectoria li{border-color:#17183a40}
+#trayectoria li b{color:var(--rojo)}
+.par{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:40px}
+.par h3{margin-bottom:16px}
+.prensa{margin-top:32px}
+.libros{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,72px);margin-top:40px}
+.libro{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:24px;align-items:start}
+.libro img{width:100%;height:auto;box-shadow:0 10px 24px #17183a40}
+.libro p{margin-top:10px}
+.fin{background:var(--azul);color:#fff}
+.fin .in{display:grid;gap:22px}
+.fin p{font-size:19px}
+.links{display:flex;flex-wrap:wrap;gap:14px}
+small{font-size:14px}
+dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:var(--tinta);color:#fff}
+dialog[open]{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,30vw)}
+dialog figure{margin:0;padding:20px;display:grid;grid-template-rows:minmax(0,1fr);place-items:center;min-height:0;overflow:hidden}
+dialog figure.clara{background:#fff}
+dialog figure img{max-height:100%;width:min(100%,var(--w));height:100%;object-fit:contain}
+.ficha{padding:32px 28px 28px;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:20px;min-height:0;background:var(--azul)}
+.ficha div:first-child{overflow-y:auto;scrollbar-width:thin;scrollbar-color:#ffffff80 transparent;padding-right:8px}
+.ficha .links{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ficha .btn{justify-content:center;justify-self:stretch}
+.ficha h3{font:400 30px/1.15 Bevan,Rockwell,serif;margin-bottom:14px}
+.ficha p:not(:empty){margin-bottom:12px}
+#vv{white-space:pre-line}
+#ve,.gal .est{font-weight:600}
+.ficha .btn{padding:0 18px}
+@media(max-width:820px){.dos,.libros{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){
+ dialog[open]{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+ .ficha{max-height:52dvh;padding:18px 18px 20px;gap:14px}.ficha h3{font-size:24px;margin-bottom:8px}.ficha .links{gap:8px}.ficha .btn{padding:0 13px;font-size:16px}
+}
+@media(max-width:640px){
+ .hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero img{order:-1;height:46vh}.hero>div{padding:32px 18px 44px}
+ nav a:first-child{display:none}nav{justify-content:space-between;gap:8px}nav a{font-size:15px}
+ .gal button{flex:1 1 100%;max-width:none}.gal::after{display:none}
+ .libro{grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Principal"><a href="#inicio">Alexander Calderón</a><a href="#obras">Obras</a><a href="#vida">Vida</a><a href="#trayectoria">Trayectoria</a><a href="#libros">Libros</a><a href="#contacto">Contacto</a></nav>
+
+<header class="hero" id="inicio">
+  <div>
+    <h1>Alexander Calderón Palacios</h1>
+    <p>Pintor, escultor y maestro de Puerto Rico, Caquetá. Su obra nace de la selva amazónica, sus aves y su gente.</p>
+    <a class="btn" href="#obras">Ver las obras</a>
+  </div>
+  <img src="img/principal.jpg" width="634" height="896" alt="Pintura de rostros indígenas, guacamayas, loros y tucanes entre hojas de la selva">
+</header>
+
+<main>
+<section class="band" id="obras"><div class="in">
+  <h2>Pinturas</h2>
+  <p class="nota">Toque una obra para verla completa y leer lo que cuenta Alexander.</p>
+  <p class="nota" id="aviso" hidden><small>Borrador, todavía sin publicar.</small></p>
+  <div class="gal" id="nuevas"></div>
+  <h2 class="sub">Esculturas</h2>
+  <p class="nota">Trabaja con madera reciclada y con lo que deja el río o encuentra en potreros y montañas.</p>
+  <div class="gal" id="esculturas"></div>
+  <h2 class="sub">Pinturas con su poema</h2>
+  <p class="nota">Salen de <i>Entre huellas, cicatrices y… ¿recuerdos?</i>, donde pinta y escribe sobre lo mismo: la tierra, el árbol que cae, el que tuvo que irse.</p>
+  <div class="gal" id="libro"></div>
+</div></section>
+
+<section class="band vida" id="vida"><div class="in dos">
+  <div>
+    <h2>Del sacerdocio al arte</h2>
+    <p>Nació en Solano, Caquetá. Estudió filosofía y teología, y fue sacerdote en pueblos del Caquetá hasta 2005.</p>
+    <p>Después se radicó en Puerto Rico, donde enseña, pinta y hace esculturas con madera recogida en ríos y potreros. Allí tiene Eco Fortunarte, su galería, con una idea sencilla: la fortuna de unir la naturaleza con el arte.</p>
+    <blockquote>«El trabajo que realizo es un asombro en medio de la cotidianidad, es un encuentro con el color, con la naturaleza, con las aves».</blockquote>
+  </div>
+  <ol>
+    <li><b>1972</b><span>Nace en Solano, Caquetá.</span></li>
+    <li><b>1991</b><span>Viaja a Bogotá a estudiar filosofía y teología.</span></li>
+    <li><b>1998</b><span>Es ordenado sacerdote.</span></li>
+    <li><b>2005</b><span>Deja el sacerdocio y comienza otro camino en Puerto Rico, Caquetá.</span></li>
+    <li><b>2009</b><span>Publica <i>Entre huellas, cicatrices y… ¿recuerdos?</i></span></li>
+    <li><b>2018</b><span>Publica <i>Líder es</i>, con textos de Iván Octavio Galvis Malaver.</span></li>
+  </ol>
+</div></section>
+
+<section class="band" id="trayectoria"><div class="in">
+  <h2>Reconocimientos y exposiciones</h2>
+  <p class="nota">Dos veces en el salón nacional de arte popular de la Fundación BAT y obra expuesta en España, México y Brasil. Cada enlace lleva a la fuente.</p>
+  <div class="dos par">
+    <div><h3>Reconocimientos y selecciones</h3><ol>
+      <li><b>2012</b><span>Seleccionado en <a href="https://www.banrepcultural.org/exposiciones/imagen-regional-7"><i>Imagen Regional 7</i></a>, del Banco de la República. Expone en la Casa Republicana de la Biblioteca Luis Ángel Arango, en Bogotá.</span></li>
+      <li><b>2013</b><span><a href="https://www.eltiempo.com/archivo/documento/CMS-13122455">Mención honorífica del jurado</a> en el IV Salón BAT de Arte Popular, por la instalación <i>Se-Pelió</i>. Al salón se postularon 1.650 proyectos.</span></li>
+      <li><b>2020</b><span><a href="https://artesinfronterasporlapaz.blogspot.com/2020/08/gracias-mexico-una-vez-mas-elpueblo.html">Reconocimiento</a> por la exposición de apertura de la Casa Museo Ernesto Ríos, en Ciudad de México.</span></li>
+      <li><b>2020</b><span><a href="https://artesinfronterasporlapaz.blogspot.com/2020/09/resultados-convocatoria-tercer-festival.html">Seleccionado</a> para el Tercer Festival Arte sin Fronteras por la Paz, que recibió 248 aspirantes.</span></li>
+      <li><b>2020</b><span><a href="https://elcolonodelsur.com/2020/03/09/noche-de-galardones-33-anos-ultimos-postulados/">Postulado</a> como artista a la Noche de Galardones del Caquetá.</span></li>
+      <li><b>2021</b><span><i>Sed</i> queda <a href="https://www.fundacionbat.com.co/file/noticia/3114_Obras_preseleccionadas_VII_Salo__n_BAT.pdf">preseleccionada</a> en el VII Salón BAT de Arte Popular.</span></li>
+      <li><b>2024</b><span><a href="https://www.huilaturistica.com/2024/10/xx-salon-de-artes-del-caqueta-un-ciclo.html">Mención de honor</a> en el XX Salón de Arte del Caquetá, en Morelia.</span></li>
+      <li><b>2025</b><span><i>A nuestra tierra</i> llega al <a href="https://www.radionacional.co/cultura/arte/gran-salon-nacional-de-arte-popular-del-bat-2025-participantes">VIII Salón BAT de Arte Popular</a>, al que se inscribieron 1.900 propuestas. Se expone en el Museo Colonial, en Bogotá.</span></li>
+      <li><b>2026</b><span><i>A nuestra tierra</i> entra en la <a href="https://www.fundacionbat.com.co/file/noticia/7118_Obras_itinerancia_nacional_2026___2027.pdf">itinerancia nacional</a> del Salón BAT por siete ciudades, hasta enero de 2027.</span></li>
+      <li><b>2026</b><span>Seleccionado para el libro internacional <a href="https://www.mirartegaleria.com/2026/12/alexander-calderon-palacios-un-maestro-colombiano-del-arte-contemporaneo.html"><i>30 Maestros del Arte Contemporáneo</i></a>, en preparación.</span></li>
+    </ol></div>
+    <div><h3>Exposiciones e invitaciones</h3><ol>
+      <li><b>2017</b><span>Entre los artistas confirmados del <a href="https://www.mirartegaleria.com/2017/07/importantes-artistas-confirman-su.html">Festival Internacional Arte sin Fronteras por la Paz</a>, en el Museo de Arte Contemporáneo del Huila, en Neiva.</span></li>
+      <li><b>2018</b><span><a href="https://artesinfronterasporlapaz.blogspot.com/2018/07/certificaciones-colores-del-mundo-de.html"><i>Colores del Mundo</i></a>, Sala Aires, Córdoba, España.</span></li>
+      <li><b>2020</b><span><a href="https://asociacionairesdecordoba.blogspot.com/2020/03/"><i>InTangibles de la imagen</i></a>, Sala Aires, Córdoba, España. Invitado especial.</span></li>
+      <li><b>2020</b><span><a href="https://artesinfronterasporlapaz.blogspot.com/2020/03/certificacion-de-participacion-artistas.html"><i>Mosaico Internacional de Arte Armemos la Paz</i></a>, Universidad Surcolombiana, Neiva.</span></li>
+      <li><b>2020</b><span><a href="https://artesinfronterasporlapaz.blogspot.com/2020/10/renacer-exposicion-neiva-huila-colombia.html"><i>Renacer</i></a>, Museo de Arte Contemporáneo del Huila, Neiva.</span></li>
+      <li><b>2021</b><span><a href="https://artesinfronterasporlapaz.blogspot.com/2021/08/sofarte-sonando-un-mundo-mejor.html"><i>SofArte</i></a>, exposición virtual con 75 artistas de 14 países.</span></li>
+      <li><b>2024</b><span><a href="https://artesinfronterasporlapaz.blogspot.com/2024/04/certificados-del-mosaico-artistico-mas.html">Mosaico artístico de Mocorito</a>, Sinaloa, México.</span></li>
+      <li><b>2024</b><span><a href="https://www.arteinformado.com/agenda/f/i-bienal-microarte-2024-visiones-contemporaneas-233017">I Bienal MicroArte</a>, Universidad Surcolombiana, Neiva.</span></li>
+      <li><b>2024</b><span><a href="https://www.arteinformado.com/agenda/f/exposicion-internacional-de-arte-portapaz-el-arte-como-transformacion-234905"><i>El arte como transformación</i></a>, Casa de la Cultura de Barichara, Santander.</span></li>
+      <li><b>2025</b><span><a href="https://www.radionacional.co/cultura/doncello-caqueta-sede-21-salon-departamental-artes">21.º Salón Departamental de Artes</a>, El Doncello, Caquetá. Artista invitado, con <i>Remembranza</i>.</span></li>
+      <li><b>2025</b><span><a href="https://www.paisajesybodegones.com/2025/11/entrevista-huila-tv-semillas-armonia-2025-asamblea-huila.html"><i>Semillas de Armonía</i></a>, Asamblea del Huila, Neiva. Lleva <a href="https://www.mirartegaleria.com/2025/10/alexander-calderon-palacios-semillas-de-armonia-2025-el-arte-que-ensena-desde-colombia_0277768601.html"><i>¡A clase!</i></a>.</span></li>
+      <li><b>2026</b><span><a href="https://www.mirartegaleria.com/2026/08/color-journeys-brasil-exposicion-sayder-sdr.html"><i>Color Journeys</i></a>, Casa RO SP, São Paulo, Brasil.</span></li>
+    </ol></div>
+  </div>
+  <p class="prensa">Han escrito sobre su obra la revista brasileña <a href="https://www.magazineeacao.com.br/a-resiliencia-poetica-de-alexander-calderon-palacios/amp/">Magazine Ação</a>, <a href="https://www.radionacional.co/cultura/arte/gran-salon-nacional-de-arte-popular-del-bat-2025-participantes">Radio Nacional de Colombia</a> y <a href="https://www.mirartegaleria.com/2026/12/alexander-calderon-palacios-un-maestro-colombiano-del-arte-contemporaneo.html">Mirarte Galería</a>.</p>
+</div></section>
+
+<section class="band" id="libros"><div class="in">
+  <h2>Los libros</h2>
+  <div class="libros">
+    <article class="libro"><img src="img/libro-entre-huellas.jpg" loading="lazy" alt="Detalle de la portada de Entre huellas, cicatrices y… ¿recuerdos?"><div>
+      <h3>Entre huellas, cicatrices y… ¿recuerdos?</h3>
+      <p>Poemas, relatos breves y pinturas sobre la selva, la colonización, el desplazamiento y la esperanza. Cierra con ejercicios para crear en el aula.</p><p>2009</p></div></article>
+    <article class="libro"><img src="img/libro-lider-es.jpg" loading="lazy" alt="Portada de Líder es"><div>
+      <h3>Líder es</h3>
+      <p>Historias de vida de hombres nacidos en el campo colombiano, con reflexiones, cartas y dibujos de Alexander. Incluye textos de Iván Octavio Galvis Malaver.</p><p>2018</p></div></article>
+  </div>
+</div></section>
+</main>
+
+<footer class="band fin" id="contacto"><div class="in">
+  <h2>¿Le interesa una obra?</h2>
+  <p>Escríbale a Alexander para preguntar por una pintura, un encargo o una visita a la galería en Puerto Rico, Caquetá.</p>
+  <div class="links" id="links"></div>
+  <small>© Alexander Calderón Palacios. Las imágenes y los textos son del autor; no se pueden reproducir sin su permiso.</small>
+</div></footer>
+
+<dialog id="visor" aria-labelledby="vt">
+  <figure id="vf"><img id="vi" alt=""></figure>
+  <div class="ficha"><div><h3 id="vt"></h3><p id="vd"></p><p id="ve"></p><p id="vv"></p></div>
+  <div class="links"><button class="btn" id="ant">Anterior</button><button class="btn" id="sig">Siguiente</button><a class="btn" id="preg" target="_blank" rel="noopener">Preguntar</a><button class="btn" id="cerrar">Cerrar</button></div></div>
+</dialog>
+
+<script src="obras.js"></script>
+<script src="pagina.js"></script>
+</body>
+</html>
